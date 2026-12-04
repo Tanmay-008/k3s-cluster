@@ -41,11 +41,13 @@ spec:
               command: ["rabbitmq-diagnostics", "-q", "ping"]
             initialDelaySeconds: 20
             periodSeconds: 10
+            timeoutSeconds: 10
           livenessProbe:
             exec:
               command: ["rabbitmq-diagnostics", "-q", "ping"]
             initialDelaySeconds: 45
             periodSeconds: 30
+            timeoutSeconds: 10
           volumeMounts:
             - name: rabbitmq-data
               mountPath: /var/lib/rabbitmq
