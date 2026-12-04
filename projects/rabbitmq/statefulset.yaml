@@ -22,9 +22,13 @@ spec:
               containerPort: 5672
             - name: management
               containerPort: 15672
-          envFrom:
-            - secretRef:
-                name: rabbitmq-secret
+          env:
+            - name: RABBITMQ_DEFAULT_USER
+              value: "tanmay"
+            - name: RABBITMQ_DEFAULT_PASS
+              value: "Tanmay@2004"
+            - name: RABBITMQ_ERLANG_COOKIE
+              value: "k9P2mX7vL4qR8wN3bT6yJ1zF5cH0dV2sr3t"
           resources:
             requests:
               memory: "256Mi"
