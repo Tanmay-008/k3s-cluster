@@ -3,7 +3,7 @@ k3s-apps-chart:
   replicaCount: 1
   image:
     repository: tanmay678/newsverify-backend
-    tag: 1.0.4
+    tag: 1.0.5
   service:
     type: ClusterIP
     name: newsverify-backend-service
